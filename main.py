@@ -8,7 +8,7 @@ from pathlib import Path
 
 ENTRY = (
     "Out of office: I hid both return-flight socks under the sofa, "
-    "then sat on the evidence."
+    "sat on the evidence, and I regret absolutely nothing."
 )
 
 
